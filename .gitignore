@@ -1,0 +1,9 @@
+# Common Python/RPi garbage
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.env
+*.swp
+*~
+
