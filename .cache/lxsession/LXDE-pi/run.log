@@ -1,0 +1,149 @@
+** Message: 17:40:23.814: environement.vala:58: Exporting primary_variable
+** Message: 17:40:23.814: environement.vala:59: desktop_environnement XDG_CURRENT_DESKTOP
+** Message: 17:40:23.815: environement.vala:150: confir_dirs is null, export : /etc/xdg
+** Message: 17:40:23.815: environement.vala:184: Exporting XDG_CONFIG_DIRS
+** Message: 17:40:23.815: environement.vala:218: custom_data :
+** Message: 17:40:23.816: environement.vala:219: data_dirs :/usr/share/fkms:/usr/local/share:/usr/share/raspi-ui-overrides:/usr/share:/usr/share/gdm:/var/lib/menu-xdg
+** Message: 17:40:23.816: environement.vala:220: data_dirs not null, export : /usr/share/fkms:/usr/local/share:/usr/share/raspi-ui-overrides:/usr/share:/usr/share/gdm:/var/lib/menu-xdg
+** Message: 17:40:23.816: environement.vala:225: Exporting XDG_DATA_DIRS
+** Message: 17:40:23.818: utils.vala:138: Config system location : /etc/xdg/lxsession/LXDE-pi
+** Message: 17:40:23.842: utils.vala:144: System system path location : /etc/xdg/lxsession/LXDE-pi/desktop.conf
+** Message: 17:40:23.842: utils.vala:148: Final file used : /etc/xdg/lxsession/LXDE-pi/desktop.conf
+** Message: 17:40:23.843: utils.vala:39: Config system location : /etc/xdg/lxsession/LXDE-pi
+** Message: 17:40:23.843: utils.vala:45: System system path location : /etc/xdg/lxsession/LXDE-pi/desktop.conf
+
+** (lxsession:585): WARNING **: 17:40:23.847: utils.vala:70: No such file or directory
+** Message: 17:40:23.847: settings.vala:540: Key file does not have key “iGtk/ColorScheme” in group “GTK”
+** Message: 17:40:23.847: settings.vala:540: Key file does not have key “windows_manager/command” in group “Session”
+** Message: 17:40:23.848: settings.vala:540: Key file does not have key “panel/command” in group “Session”
+** Message: 17:40:23.848: settings.vala:540: Key file does not have key “dock/command” in group “Session”
+** Message: 17:40:23.848: settings.vala:540: Key file does not have key “file_manager/command” in group “Session”
+** Message: 17:40:23.849: settings.vala:540: Key file does not have key “desktop_manager/command” in group “Session”
+** Message: 17:40:23.849: settings.vala:540: Key file does not have key “launcher_manager/autostart” in group “Session”
+** Message: 17:40:23.850: settings.vala:540: Key file does not have key “composite_manager/command” in group “Session”
+** Message: 17:40:23.850: settings.vala:540: Key file does not have key “im1/command” in group “Session”
+** Message: 17:40:23.850: settings.vala:540: Key file does not have key “im2/command” in group “Session”
+** Message: 17:40:23.851: settings.vala:540: Key file does not have key “widget1/command” in group “Session”
+** Message: 17:40:23.851: settings.vala:540: Key file does not have key “notification/command” in group “Session”
+** Message: 17:40:23.861: settings.vala:540: Key file does not have key “keybindings/command” in group “Session”
+** Message: 17:40:23.862: settings.vala:540: Key file does not have key “im_manager/command” in group “Session”
+** Message: 17:40:23.862: settings.vala:540: Key file does not have key “screensaver/command” in group “Session”
+** Message: 17:40:23.863: settings.vala:540: Key file does not have key “power_manager/command” in group “Session”
+** Message: 17:40:23.863: settings.vala:540: Key file does not have key “audio_manager/command” in group “Session”
+** Message: 17:40:23.864: settings.vala:540: Key file does not have key “workspace_manager/command” in group “Session”
+** Message: 17:40:23.864: settings.vala:540: Key file does not have key “screenshot_manager/command” in group “Session”
+** Message: 17:40:23.865: settings.vala:540: Key file does not have key “message_manager/command” in group “Session”
+** Message: 17:40:23.865: settings.vala:540: Key file does not have key “upgrade_manager/command” in group “Session”
+** Message: 17:40:23.865: settings.vala:540: Key file does not have key “updates_manager/command” in group “Session”
+** Message: 17:40:23.866: settings.vala:540: Key file does not have key “updates_manager/timeout” in group “Session”
+** Message: 17:40:23.866: settings.vala:540: Key file does not have key “crash_manager/command” in group “Session”
+** Message: 17:40:23.867: settings.vala:540: Key file does not have key “crash_manager/dev_mode” in group “Session”
+** Message: 17:40:23.867: settings.vala:540: Key file does not have key “crash_manager/timeout” in group “Session”
+** Message: 17:40:23.868: settings.vala:540: Key file does not have key “upstart_user_session” in group “Session”
+** Message: 17:40:23.868: settings.vala:540: Key file does not have key “proxy_manager/http” in group “Session”
+** Message: 17:40:23.869: settings.vala:540: Key file does not have key “a11y/command” in group “Session”
+** Message: 17:40:23.869: settings.vala:540: Key file does not have key “xrandr/command” in group “Session”
+** Message: 17:40:23.869: settings.vala:540: Key file does not have key “network_gui/command” in group “Session”
+** Message: 17:40:23.870: settings.vala:540: Key file does not have key “webbrowser/command” in group “Session”
+** Message: 17:40:23.870: settings.vala:540: Key file does not have key “email/command” in group “Session”
+** Message: 17:40:23.871: settings.vala:540: Key file does not have key “pdf_reader/command” in group “Session”
+** Message: 17:40:23.871: settings.vala:540: Key file does not have key “video_player/command” in group “Session”
+** Message: 17:40:23.892: settings.vala:540: Key file does not have key “audio_player/command” in group “Session”
+** Message: 17:40:23.892: settings.vala:540: Key file does not have key “image_display/command” in group “Session”
+** Message: 17:40:23.893: settings.vala:540: Key file does not have key “text_editor/command” in group “Session”
+** Message: 17:40:23.893: settings.vala:540: Key file does not have key “archive/command” in group “Session”
+** Message: 17:40:23.893: settings.vala:540: Key file does not have key “charmap/command” in group “Session”
+** Message: 17:40:23.894: settings.vala:540: Key file does not have key “calculator/command” in group “Session”
+** Message: 17:40:23.894: settings.vala:540: Key file does not have key “spreadsheet/command” in group “Session”
+** Message: 17:40:23.894: settings.vala:540: Key file does not have key “bittorent/command” in group “Session”
+** Message: 17:40:23.895: settings.vala:540: Key file does not have key “document/command” in group “Session”
+** Message: 17:40:23.895: settings.vala:540: Key file does not have key “webcam/command” in group “Session”
+** Message: 17:40:23.896: settings.vala:540: Key file does not have key “burn/command” in group “Session”
+** Message: 17:40:23.896: settings.vala:540: Key file does not have key “notes/command” in group “Session”
+** Message: 17:40:23.896: settings.vala:540: Key file does not have key “disk_utility/command” in group “Session”
+** Message: 17:40:23.897: settings.vala:540: Key file does not have key “tasks/command” in group “Session”
+** Message: 17:40:23.897: settings.vala:540: Key file does not have group “Keymap”
+** Message: 17:40:23.897: settings.vala:540: Key file does not have key “laptop_mode” in group “State”
+** Message: 17:40:23.898: settings.vala:540: Key file does not have key “gnome” in group “Dbus”
+** Message: 17:40:23.898: settings.vala:540: Key file does not have key “type” in group “Environment”
+** Message: 17:40:23.899: settings.vala:540: Key file does not have key “ubuntu_menuproxy” in group “Environment”
+** Message: 17:40:23.899: settings.vala:540: Key file does not have key “toolkit_integration” in group “Environment”
+** Message: 17:40:23.900: settings.vala:540: Key file does not have key “gtk/overlay_scrollbar_disable” in group “Environment”
+** Message: 17:40:23.900: settings.vala:540: Key file does not have key “qt/force_theme” in group “Environment”
+** Message: 17:40:23.901: settings.vala:540: Key file does not have key “qt/platform” in group “Environment”
+** Message: 17:40:23.929: settings.vala:462: Monitoring: /etc/xdg/lxsession/LXDE-pi/desktop.conf
+** Message: 17:40:23.929: settings.vala:470: Desktop file is not in config home, monitoring creation of it
+** Message: 17:40:23.932: settings.vala:485: Monitoring home path: /home/pi/.config/lxsession/LXDE-pi/desktop.conf
+** Message: 17:40:23.933: environement.vala:79: Exporting variable
+** Message: 17:40:23.933: environement.vala:80: desktop_environnement XDG_CURRENT_DESKTOP
+** Message: 17:40:23.933: environement.vala:177: custom_config :
+** Message: 17:40:23.934: environement.vala:178: config_dirs :/etc/xdg
+** Message: 17:40:23.934: environement.vala:179: confir_dirs not null, export : /etc/xdg
+** Message: 17:40:23.934: environement.vala:184: Exporting XDG_CONFIG_DIRS
+** Message: 17:40:23.934: environement.vala:218: custom_data :
+** Message: 17:40:23.935: environement.vala:219: data_dirs :/usr/share/fkms:/usr/local/share:/usr/share/raspi-ui-overrides:/usr/share:/usr/share/gdm:/var/lib/menu-xdg
+** Message: 17:40:23.935: environement.vala:220: data_dirs not null, export : /usr/share/fkms:/usr/local/share:/usr/share/raspi-ui-overrides:/usr/share:/usr/share/gdm:/var/lib/menu-xdg
+** Message: 17:40:23.935: environement.vala:225: Exporting XDG_DATA_DIRS
+** Message: 17:40:23.936: utils.vala:39: Config system location : /etc/xdg/lxsession/LXDE-pi
+** Message: 17:40:23.936: utils.vala:45: System system path location : /etc/xdg/lxsession/LXDE-pi/desktop.conf
+
+** (lxsession:585): WARNING **: 17:40:23.937: utils.vala:70: No such file or directory
+** Message: 17:40:23.938: environement.vala:254: No entry in [Environment_variable]. Key file does not have group “Environment_variable”
+
+** (lxsession:585): WARNING **: 17:40:24.022: process.vala:49: Failed to execute child process “xprop” (No such file or directory)
+
+** (lxsession:585): WARNING **: 17:40:24.022: process.vala:50: Error when launching xprop
+** Message: 17:40:24.023: utils.vala:138: Config system location : /etc/xdg/lxsession/LXDE-pi
+** Message: 17:40:24.023: utils.vala:144: System system path location : /etc/xdg/lxsession/LXDE-pi/conffiles.conf
+** Message: 17:40:24.023: utils.vala:148: Final file used : /etc/xdg/lxsession/LXDE-pi/conffiles.conf
+** Message: 17:40:24.024: options.vala:164: Activate xsettings_manager build-in
+** Message: 17:40:24.024: utils.vala:39: Config system location : /etc/xdg/lxsession/LXDE-pi
+** Message: 17:40:24.025: utils.vala:45: System system path location : /etc/xdg/lxsession/LXDE-pi/desktop.conf
+
+** (lxsession:585): WARNING **: 17:40:24.026: utils.vala:70: No such file or directory
+** Message: 17:40:24.157: app.vala:728: polkit separate
+** Message: 17:40:24.157: app.vala:728: polkit separate
+** Message: 17:40:24.213: app.vala:76: Launching lxpolkit 
+** Message: 17:40:24.214: utils.vala:138: Config system location : /etc/xdg/lxsession/LXDE-pi
+** Message: 17:40:24.215: utils.vala:144: System system path location : /etc/xdg/lxsession/LXDE-pi/autostart
+** Message: 17:40:24.215: utils.vala:148: Final file used : /etc/xdg/lxsession/LXDE-pi/autostart
+** Message: 17:40:24.216: autostart.vala:42: Autostart path : /etc/xdg/lxsession/LXDE-pi/autostart
+** Message: 17:40:24.301: app.vala:76: Launching lxpanel 
+** Message: 17:40:24.361: app.vala:76: Launching pcmanfm 
+
+** (lxsession:585): WARNING **: 17:40:24.405: app.vala:86: Failed to execute child process “xscreensaver” (No such file or directory)
+
+** (lxsession:585): WARNING **: 17:40:24.408: app.vala:87: Error when launching xscreensaver
+** Message: 17:40:24.475: options.vala:107: Create build-in Clipboard
+** Message: 17:40:24.493: main.vala:450: Check keymap_mode (null)
+** Message: 17:40:24.563: app.vala:76: Launching /usr/bin/ssh-agent 
+SSH_AUTH_SOCK=/tmp/ssh-qZtGUxjaElPZ/agent.779; export SSH_AUTH_SOCK;
+SSH_AGENT_PID=791; export SSH_AGENT_PID;
+echo Agent pid 791;
+** Message: 17:40:25.411: app.vala:130: /usr/bin/ssh-agent exit with this type of exit: 0
+Openbox-Message: Unable to find a valid menu file "/usr/share/lxde/openbox/menu.xml"
+** Message: 17:40:43.908: x-terminal-emulator has very limited support, consider choosing another terminal
+** Message: 17:41:03.989: x-terminal-emulator has very limited support, consider choosing another terminal
+grep: /home/pi/.config/lxpanel/LXDE-pi/panels/*: No such file or directory
+** Message: 17:41:15.439: netman: network manager service not running; plugin hidden
+** Message: 17:41:15.728: Connecting ...
+** Message: 17:41:15.729: Status changed to down
+
+** (lxpanel:772): CRITICAL **: 17:41:15.730: dhcpcd_open: Inappropriate ioctl for device
+** Message: 17:41:17.287: ptbatt: battery 0 not found
+** Message: 17:41:17.563: Status changed to opened
+** Message: 17:41:17.564: Connected to dhcpcd-8.1.2
+** Message: 17:41:17.567: Status changed to connected
+** Message: 17:41:17.568: wlan0: Associated with ytp-53616
+** Message: 17:41:17.569: wlan0: Configured 192.168.1.124/24
+** Message: 17:41:17.569: wlan0: ROUTERADVERT
+** Message: 17:41:17.579: wlan0: WPA status connected
+** Message: 17:41:19.416: up: Checking for updates
+** Message: 17:41:33.984: up: Cache updated - comparing versions
+** Message: 17:42:14.049: up: Check complete - 82 updates available
+** Message: 17:43:05.763: wlan0: Disassociated from ytp-53616
+** Message: 17:43:05.768: Status changed to disconnected
+** Message: 17:43:05.842: wlan0: Associated with ytp-53616
+** Message: 17:43:05.846: Status changed to connecting
+** Message: 17:43:11.846: wlan0: Configured 192.168.1.124/24
+** Message: 17:43:11.847: Status changed to connected

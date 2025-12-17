@@ -1,0 +1,58 @@
+2025-12-15 15:31:37,816 - root - INFO - rollo.py gestarted
+2025-12-15 15:31:37,933 - root - INFO - main gestarted
+2025-12-15 15:31:37,965 - root - INFO - Schedule configured: Hochfahren at 08:44, Runterfahren at 21:45
+2025-12-15 15:31:37,966 - root - INFO - init abgeschlossen - entering main loop
+2025-12-15 15:46:27,934 - root - INFO - >>> START: rollo re automatisch hochfahren
+2025-12-15 15:46:27,936 - root - INFO - Motor re_auf fährt auf - sleeping 18.5s
+2025-12-15 15:46:33,248 - root - INFO - >>> START: rollo li automatisch hochfahren
+2025-12-15 15:46:33,251 - root - INFO - Motor li_auf fährt auf  - sleeping 18.5s
+2025-12-15 15:46:46,443 - root - INFO - Motor re_auf,  elapsed time: 18.51s
+2025-12-15 15:46:46,445 - root - INFO - <<< END: rollo re automatisch hochgefahren
+2025-12-15 15:46:51,770 - root - INFO - Motor li_auf, elapsed time: 18.52s
+2025-12-15 15:46:51,778 - root - INFO - <<< END: rollo li automatisch hochgefahren
+2025-12-15 21:45:00,253 - root - INFO - ============================================================
+2025-12-15 21:45:00,255 - root - INFO - >>> START: ZEITGESCHALTET RUNTERFAHREN
+2025-12-15 21:45:00,257 - root - INFO - ============================================================
+2025-12-15 21:45:00,259 - root - INFO - Motor 1 li_ab fährt zeitgesteuert herunter, 17.0s
+2025-12-15 21:45:17,779 - root - INFO - Motor 1 li_ab zeitgesteuert heruntergefahrenlapsed time: 17.52s
+2025-12-15 21:45:17,781 - root - INFO - Motor 2 re_ab fährt zeitgesteuert herunter, 16.5s
+2025-12-15 21:45:34,700 - root - INFO - Motor 2 zeitgesteuert heruntergefahren, elapsed time: 16.92s
+2025-12-15 21:45:34,703 - root - INFO - <<< END: ZEITGESCHALTET RUNTERFAHREN
+2025-12-15 21:45:34,708 - root - INFO - ============================================================
+2025-12-16 07:22:16,946 - root - INFO - >>> START: rollo li automatisch hochfahren
+2025-12-16 07:22:16,948 - root - INFO - Motor li_auf fährt auf  - sleeping 18.5s
+2025-12-16 07:22:35,299 - root - INFO - >>> START: rollo re automatisch hochfahren
+2025-12-16 07:22:35,301 - root - INFO - Motor re_auf fährt auf - sleeping 18.5s
+2025-12-16 07:22:35,453 - root - INFO - Motor li_auf, elapsed time: 18.51s
+2025-12-16 07:22:35,455 - root - INFO - <<< END: rollo li automatisch hochgefahren
+2025-12-16 07:22:53,813 - root - INFO - Motor re_auf,  elapsed time: 18.51s
+2025-12-16 07:22:53,815 - root - INFO - <<< END: rollo re automatisch hochgefahren
+2025-12-16 08:44:00,664 - root - INFO - ============================================================
+2025-12-16 08:44:00,666 - root - INFO - >>> START: ZEITGESCHALTET HOCHFAHREN
+2025-12-16 08:44:00,668 - root - INFO - ============================================================
+2025-12-16 08:44:00,670 - root - INFO - Switch NOT pressed - skipping hochfahren
+2025-12-16 08:44:00,672 - root - INFO - <<< END: ZEITGESCHALTET HOCHFAHREN
+2025-12-16 08:44:00,674 - root - INFO - ============================================================
+2025-12-16 21:45:00,403 - root - INFO - ============================================================
+2025-12-16 21:45:00,406 - root - INFO - >>> START: ZEITGESCHALTET RUNTERFAHREN
+2025-12-16 21:45:00,407 - root - INFO - ============================================================
+2025-12-16 21:45:00,409 - root - INFO - Motor 1 li_ab fährt zeitgesteuert herunter, 17.0s
+2025-12-16 21:45:17,929 - root - INFO - Motor 1 li_ab zeitgesteuert heruntergefahrenlapsed time: 17.52s
+2025-12-16 21:45:17,931 - root - INFO - Motor 2 re_ab fährt zeitgesteuert herunter, 16.5s
+2025-12-16 21:45:34,851 - root - INFO - Motor 2 zeitgesteuert heruntergefahren, elapsed time: 16.92s
+2025-12-16 21:45:34,853 - root - INFO - <<< END: ZEITGESCHALTET RUNTERFAHREN
+2025-12-16 21:45:34,855 - root - INFO - ============================================================
+2025-12-17 08:44:00,974 - root - INFO - ============================================================
+2025-12-17 08:44:00,976 - root - INFO - >>> START: ZEITGESCHALTET HOCHFAHREN
+2025-12-17 08:44:00,978 - root - INFO - ============================================================
+2025-12-17 08:44:00,980 - root - INFO - Switch NOT pressed - skipping hochfahren
+2025-12-17 08:44:00,982 - root - INFO - <<< END: ZEITGESCHALTET HOCHFAHREN
+2025-12-17 08:44:00,984 - root - INFO - ============================================================
+2025-12-17 09:15:18,707 - root - INFO - >>> START: rollo re automatisch hochfahren
+2025-12-17 09:15:18,709 - root - INFO - Motor re_auf fährt auf - sleeping 18.5s
+2025-12-17 09:15:30,316 - root - INFO - >>> START: rollo li automatisch hochfahren
+2025-12-17 09:15:30,319 - root - INFO - Motor li_auf fährt auf  - sleeping 18.5s
+2025-12-17 09:15:37,230 - root - INFO - Motor re_auf,  elapsed time: 18.52s
+2025-12-17 09:15:37,232 - root - INFO - <<< END: rollo re automatisch hochgefahren
+2025-12-17 09:15:48,840 - root - INFO - Motor li_auf, elapsed time: 18.52s
+2025-12-17 09:15:48,842 - root - INFO - <<< END: rollo li automatisch hochgefahren
